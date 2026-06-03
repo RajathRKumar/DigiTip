@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "437961437032",
+    "project_id": "digitip-c9a79",
+    "storage_bucket": "digitip-c9a79.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:437961437032:android:43cd5af1d796ab21e830dd",
+        "android_client_info": {
+          "package_name": "com.example.digitip"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRwx5ocoYwGdWPMX9NxoI4QwrCNosGoQM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

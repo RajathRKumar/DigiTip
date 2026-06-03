@@ -1,0 +1,25 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:padding="16dp" android:background="@android:color/white">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <!--  Name Input  -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Enter Name" android:textSize="16sp" android:layout_marginTop="8dp"/>
+        <EditText android:id="@+id/etName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Enter your name" android:inputType="textPersonName" android:background="@drawable/border_edittext" android:padding="18dp" android:layout_marginTop="4dp"/>
+        <!--  Phone Number Input  -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Enter Phone Number" android:textSize="16sp" android:layout_marginTop="8dp"/>
+        <EditText android:id="@+id/etPhone" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Enter your phone number" android:inputType="phone" android:background="@drawable/border_edittext" android:padding="18dp" android:layout_marginTop="4dp"/>
+        <!--  Address Input  -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Enter Address" android:textSize="16sp" android:layout_marginTop="8dp"/>
+        <EditText android:id="@+id/etAddress" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Enter your address" android:inputType="textPostalAddress" android:background="@drawable/border_edittext" android:padding="18dp" android:layout_marginTop="4dp"/>
+        <!--  Hotel Selection (Spinner)  -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Select Hotel" android:textSize="16sp" android:layout_marginTop="8dp"/>
+        <Spinner android:id="@+id/spHotel" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/border_edittext" android:padding="18dp" android:layout_marginTop="4dp"/>
+        <!--  UPI ID Input  -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Enter UPI ID" android:textSize="16sp" android:layout_marginTop="8dp"/>
+        <EditText android:id="@+id/etUpi" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Enter your UPI ID" android:inputType="textEmailAddress" android:background="@drawable/border_edittext" android:padding="18dp" android:layout_marginTop="4dp"/>
+        <!--  Worker ID Display  -->
+        <TextView android:id="@+id/tvWorkerId" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Worker ID: " android:textSize="16sp" android:textStyle="bold" android:layout_marginTop="12dp"/>
+        <!--  Save Button  -->
+        <Button android:id="@+id/btnSave" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Save" android:layout_marginTop="16dp" android:backgroundTint="@color/design_default_color_primary" android:textColor="@android:color/white"/>
+        <!--  Edit Info Button  -->
+        <Button android:id="@+id/btnEditInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Edit Info" android:layout_marginTop="16dp" android:backgroundTint="@android:color/holo_orange_light" android:textColor="@android:color/white" android:visibility="gone"/>
+    </LinearLayout>
+</ScrollView>
